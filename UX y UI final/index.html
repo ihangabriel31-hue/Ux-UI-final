@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <title>Centro de adoptaciones de Puerto Rico</title>
+
+    <style>
+
+h1{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+
+    font-size:35px;
+
+    text-align: left;
+
+    color:rgb(255, 255, 255);
+
+    background-color:rgb(17, 149, 17);
+}
+
+h2{
+    font-size: normal;
+
+    color:black;
+
+}
+body{
+    font-size: 20px;
+
+    font-family: cursive;
+
+    color:black;
+
+    background-color: green;
+
+    text-align: center;
+
+
+}
+
+.animales{
+
+    margin: 100px 0 0 200px;
+
+    width: 70%;
+
+    height: 450px;
+
+    display:flex;
+
+    justify-content: center;
+
+    gap: 7px;
+}
+
+.animales img {
+
+    width: 15%;
+
+    height:100%;
+
+    object-fit: cover;
+
+    border: 5px solid greenyellow;
+
+    border-radius: 5px;
+
+    transition: all ease-in-out 0.6s;
+}
+
+.animales img:hover {
+
+    width: 60%;
+
+}
+
+nav ul{
+    list-style-type: none;
+
+    background-color: greenyellow;
+
+    padding: 0px;
+
+    margin: 0px;
+
+    overflow: hidden;
+
+}
+
+nav a{
+    color:rgb(3, 101, 58);
+    
+    text-decoration: none;
+
+    font-size:24px;
+
+    padding: 10px;
+
+    display: block;
+
+}
+
+nav li{
+    float: left;
+
+}
+
+nav a:hover{
+    background-color: lightgreen;
+}
+
+.M1{
+    background-color: beige;
+    
+    display:inline-table;
+
+    align-items: center;
+
+    justify-content: space-around;
+
+    border: 5px solid rgb(6, 189, 171);
+
+    margin: 7px;
+
+    width: 250px;
+
+
+}   
+
+.M1 img{
+    aspect-ratio: 4/3;
+
+    object-fit: cover;
+
+    width: 100%;
+
+    height: 400px;
+}
+
+.M1 .info{
+    background-color: beige;
+    padding: 5px;
+
+    text-align: center;
+
+    font-size: 20px;
+
+    font-family: fantasy;
+
+    color: maroon;
+}
+
+.M2{
+    background-color: beige;
+    
+    display:inline-table;
+
+    align-items: center;
+
+    justify-content: space-around;
+
+    border: 5px solid rgb(63, 7, 109);
+
+    margin: 7px;
+
+    width: 250px;
+
+
+}
+
+.M2 img{
+    aspect-ratio: 4/3;
+
+    object-fit: cover;
+
+    width: 100%;
+
+    height: 400px;
+
+}
+
+.M2 .info{
+
+    background-color: beige;
+    padding: 5px;
+
+    text-align: center;
+
+    font-size: 20px;
+
+    font-family: fantasy;
+
+    color: #e2c509;
+}
+#error{
+    
+    color: red;
+
+    font-size: 21px;
+}
+
+label{
+    font-size: 27px;
+
+    font-family: cursive;
+
+    color: black;
+}
+select{
+    font-size: 18px;
+
+    font-family: arial;
+
+    color: black;
+
+    width: 350px;
+
+    height: 55px;
+}
+
+option{
+    font-size: 24px;
+
+    font-family: arial;
+
+    color: black;
+}
+#form{
+    align-items: center;
+
+    justify-content: center;
+
+}
+
+#form input{
+    font-size: 21px;
+
+    width: 350px;
+
+    height: 55px;
+}
+
+button{
+
+    font-weight: bold;
+
+    background-color: greenyellow;
+
+    color: black;
+
+    width: 150px;
+
+    height: 50px;
+}
+
+button:hover{
+    border: 5px solid green;
+    background-color: purple;
+}
+    </style>
+
+</head>
+<body>
+
+    <h1>Centro de Mascotas en Necesidad de Adopción en Puerto Rico</h1>
+
+    <nav>
+     <ul>
+
+        <li><a href="index.html">Home</a></li>
+    
+        <li><a href="nosotros.html">Conoce Sobre Nosotros</a></li>
+
+    
+        <li><a href="perros.html">Perros disponibles</a></li>
+
+   
+        <li><a href="gatos.html">Gatos disponibles</a></li>
+
+    
+        <li><a href="adoptar.html">Adopta una Mascota Hoy!</a></li>
+
+     </ul>
+    </nav>
+
+    <div class="animales">
+        <img src="images/images (12).jpeg">
+
+        <img src="images/adorable-ragdoll-cat.webp">
+
+        <img src="images/images (1).jpeg">
+
+        <img src="images/images (2).jpeg">
+
+        <img src="images/images (4).jpeg">
+
+        <img src="images/images (5).jpeg">
+
+        <img src="images/images (3).jpeg">
+
+
+    </div>
+    
+        <br><br><br>
+       
+     <h2>Sobre nosotros</h2>
+
+    <nav id="parrafo">
+
+     <p>
+        Aquí en el C.M.N.A  rescatamos una variedad de gatos y perros sin hogares 
+        y los transportamos a una facultad donde puedan ofrecer la ayuda y atención que necesitan..
+        Rescatamos todos tipos de diferentes tipos de gatos y perros que necesiten un lugar seguro
+        de viver temporalmente. Deseamos un hogar nuevo para todos nuestros animales y tu puedes ayudarnos con eso.
+        Necesitamos tu ayuda para darle estos animales un hogar nuevo donde pueda ser la mascota de tu familia.
+
+     </p>
+
+    </nav>
+        <h2>Conoce a Nuestros perritos</h2>
+         
+        <div class="M1">
+
+            <a target="_blank" href="images/images (6).jpeg">
+            <img src="images/images (6).jpeg" alt="dogs"></a>
+
+            <div class="info">Nala  Edad: 6 semanas</div>
+       
+        </div>
+
+        <div class="M1">
+
+            <a target="_blank" href="images/images (7).jpeg">
+            <img src="images/images (7).jpeg" alt="dogs"></a>
+
+            <div class="info">Bruno Edad: 9 años</div>
+       
+        </div>
+
+        <div class="M1">
+
+            <a target="_blank" href="images/images (8).jpeg">
+            <img src="images/images (8).jpeg" alt="dogs"></a>
+
+            <div class="info">Trufa  Edad: 9 semanas</div>
+       
+        </div>
+
+        <div class="M1">
+
+            <a target="_blank" href="images/images (9).jpeg">
+            <img src="images/images (9).jpeg" alt="dogs"></a>
+
+            <div class="info"> Max Edad: 4 años</div>
+       
+        </div>
+        <div class="M1">
+
+            <a target="_blank" href="images/images (10).jpeg">
+            <img src="images/images (10).jpeg" alt="dogs"></a>
+
+            <div class="info">Chucky Edad: 7 semanas</div>
+       
+        </div>
+        <div class="M1">
+
+            <a target="_blank" href="images/images.jpeg">
+            <img src="images/images.jpeg" alt="dogs"></a>
+
+            <div class="info">Lola Edad: 3 años</div>
+       
+        </div>
+        <div class="M1">
+
+            <a target="_blank" href="images/images (11).jpeg">
+            <img src="images/images (11).jpeg" alt="dogs"></a>
+
+            <div class="info">Lucky Edad:5 semanas</div>
+       
+        </div>
+        <div class="M1">
+
+            <a target="_blank" href="images/depositphotos_712389554-stock-photo-head-shot-golden-retriever-panting.jpg">
+            <img src="images/depositphotos_712389554-stock-photo-head-shot-golden-retriever-panting.jpg" alt="dogs"></a>
+
+            <div class="info">Thor Edad: 5 años</div>
+       
+        </div>
+        <div class="M1">
+
+            <a target="_blank" href="images/istockphoto-2235442420-612x612.jpg">
+            <img src="images/istockphoto-2235442420-612x612.jpg" alt="dogs"></a>
+
+            <div class="info">Tobey Edad: 10 meses</div>
+       
+        </div>
+         
+        <div class="M1">
+
+            <a target="_blank" href="images/WhatsApp Image 2026-12-09 at 10.45.08 AM.jpeg">
+            <img src="images/WhatsApp Image 2026-12-09 at 10.45.08 AM.jpeg" alt="dogs"></a>
+
+            <div class="info">Caramelo Edad: 3 semanas</div>
+       
+        </div>
+        <h2>Conoce a nuestros gatitos</h2>
+        
+        <div class="M2">
+
+            <a target="_blank" href="images/images (18).jpeg">
+            <img src="images/images (18).jpeg" alt="cats"></a>
+
+            <div class="info">Roxy Edad: 4 años</div>
+        </div>
+        
+        <div class="M2">
+
+            <a target="_blank" href="images/WhatsApp Image 2026-12-09 at 10.42.57 AM.jpeg">
+            <img src="images/WhatsApp Image 2026-12-09 at 10.42.57 AM.jpeg" alt="cats"></a>
+
+            <div class="info">Goldi Edad: 4 años</div>
+        </div>
+        
+         <div class="M2">
+
+            <a target="_blank" href="images/images (13).jpeg">
+            <img src="images/images (13).jpeg" alt="cats"></a>
+
+            <div class="info">Gigi Edad: 3 semanas</div>
+        </div>
+         <div class="M2">
+
+            <a target="_blank" href="images/images (14).jpeg">
+            <img src="images/images (14).jpeg" alt="cats"></a>
+
+            <div class="info">Garfield Edad: 1 años</div>
+        </div>
+         <div class="M2">
+
+            <a target="_blank" href="images/images (16).jpeg">
+            <img src="images/images (16).jpeg" alt="cats"></a>
+
+            <div class="info">Pelusa Edad: 4 semanas</div>
+        </div>
+         <div class="M2">
+
+            <a target="_blank" href="images/istockphoto-182173631-612x612.jpg">
+            <img src="images/istockphoto-182173631-612x612.jpg" alt="cats"></a>
+
+            <div class="info">Mimi Edad: 4 años</div>
+        </div>
+         <div class="M2">
+
+            <a target="_blank" href="images/british-shorthair-cat-tilting-head-looking-curious-grey-sitting-plain-peach-background-paw-raised-415316615.webp">
+            <img src="images/british-shorthair-cat-tilting-head-looking-curious-grey-sitting-plain-peach-background-paw-raised-415316615.webp" alt="cats"></a>
+
+            <div class="info">Cora Edad: 2 años</div>
+        </div>
+         <div class="M2">
+
+            <a target="_blank" href="images/images (15).jpeg">
+            <img src="images/images (15).jpeg" alt="cats"></a>
+
+            <div class="info">Simba Edad: 2 semanas</div>
+        </div>
+         <div class="M2">
+
+            <a target="_blank" href="images/depositphotos_54759913-stock-photo-small-kitten-looking-at-camera.jpg">
+            <img src="images/depositphotos_54759913-stock-photo-small-kitten-looking-at-camera.jpg" alt="cats"></a>
+
+            <div class="info">Nino Edad: 3 semanas</div>
+        </div>
+         <div class="M2">
+
+            <a target="_blank" href="images/images (17).jpeg">
+            <img src="images/images (17).jpeg" alt="cats"></a>
+
+            <div class="info">Flan Edad: 6 semanas</div>
+        </div>
+
+
+        <h2> Si quieres añadir un nuevo miembro a su familia, por favor completa el formulario de contacto ahora!</h2>
+    
+        <div id="error"></div>
+        <form id="form" action="">
+            <label>Nombre</label><br>
+            <input type="text" name="nombre" placeholder="Nombre y apellido">
+            <br><br>
+            <label>Correo electrónico</label><br>
+            <input type="email" name="correo" placeholder="Correo electrónico">
+            <br><br>
+            <label>Numero de Teléfono</label><br>
+            <input type="tel" name="telefono" placeholder="Teléfono">
+            <br><br>
+            <select>
+                <option>Escoge te animal de preferencia</option>
+                <option>Gatos</option>
+                <option>Perros</option>
+            </select>
+            <br><br>
+            <Label>Ultimo mensaje</Label><br>
+            <textarea rows="10" cols="80" placeholder="Porque quieres adoptar una mascota?(Opcional)"></textarea>
+            <br><br>
+            <button type="submit">Enviar</button>
+
+        </form>
+
+    <script>
+        const form = document.getElementById('form');
+        const nameInput = form.elements.nombre;
+        const emailInput = form.elements.correo;
+        const phoneInput = form.elements.telefono;
+        const errorElement = document.getElementById('error');
+
+        form.addEventListener('submit', (event) => {
+            const messages = [];
+
+            if (nameInput.value.trim() === '') {
+                messages.push('Nombre y apellido es requerido');
+            }
+
+            if (emailInput.value.trim() === '') {
+                messages.push('Correo electrónico es requerido');
+            }
+
+            const digits = phoneInput.value.replace(/\D/g, '');
+            if (digits.length !== 10) {
+                messages.push('Numero no es valido');
+            }
+
+            if (messages.length > 0) {
+                event.preventDefault();
+                errorElement.innerText = messages.join(', ');
+            } else {
+                errorElement.innerText = '';
+            }
+        });
+    </script>
+
+    <footer>
+        
+        <p>© 2026 Centro de Mascotas en Necesidad de Adopción en Puerto Rico.</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,290 @@
+h1{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+
+    font-size:35px;
+
+    text-align: left;
+
+    color:rgb(255, 255, 255);
+
+    background-color:rgb(17, 149, 17);
+}
+
+h2{
+    font-size: 30px;
+
+    font-family: cartoonist;
+
+    color:black;
+
+    margin: 15px 200px 15px 200px;
+
+    padding: 10px;
+
+    background-color: rgb(12, 145, 96);
+    
+    border: 5px solid rgb(7, 197, 86);
+
+}
+body{
+    font-size: 20px;
+
+    font-family: cursive;
+
+    color:black;
+
+    background-color: green;
+
+    text-align: center;
+
+    margin: 20px;
+
+    padding: 20px;
+}
+
+.animales{
+
+    margin: 100px 0 0 200px;
+
+    width: 70%;
+
+    height: 450px;
+
+    display:flex;
+
+    justify-content: center;
+
+    gap: 7px;
+}
+
+.animales img {
+
+    width: 15%;
+
+    height:100%;
+
+    object-fit: cover;
+
+    border: 5px solid greenyellow;
+
+    border-radius: 5px;
+
+    transition: all ease-in-out 0.6s;
+}
+
+.animales img:hover {
+
+    width: 60%;
+
+}
+#parrafo{
+
+    font-size: 30px;
+
+    background-color: greenyellow;
+
+    border: 5px solid rgb(7, 78, 7);
+
+    margin-left: 80px;
+
+    margin-right:80px;
+    
+    padding: 55px;
+}
+
+nav ul{
+    list-style-type: none;
+
+    background-color: greenyellow;
+
+    padding: 0px;
+
+    margin: 0px;
+
+    overflow: hidden;
+
+}
+
+nav a{
+    color:rgb(3, 101, 58);
+    
+    text-decoration: none;
+
+    font-size:24px;
+
+    padding: 10px;
+
+    display: block;
+
+}
+
+nav li{
+    float: left;
+
+}
+
+nav a:hover{
+    background-color: lightgreen;
+}
+
+.M1{
+    background-color: beige;
+    
+    display:inline-table;
+
+    align-items: center;
+
+    justify-content: space-around;
+
+    border: 5px solid rgb(6, 189, 171);
+
+    margin: 7px;
+
+    width: 250px;
+
+
+}   
+
+.M1 img{
+    aspect-ratio: 4/3;
+
+    object-fit: cover;
+
+    width: 100%;
+
+    height: 400px;
+}
+
+.M1 .info{
+    background-color: beige;
+    padding: 5px;
+
+    text-align: center;
+
+    font-size: 20px;
+
+    font-family: fantasy;
+
+    color: maroon;
+}
+
+.M2{
+    background-color: beige;
+    
+    display:inline-table;
+
+    align-items: center;
+
+    justify-content: space-around;
+
+    border: 5px solid rgb(63, 7, 109);
+
+    margin: 7px;
+
+    width: 250px;
+
+
+}
+
+.M2 img{
+    aspect-ratio: 4/3;
+
+    object-fit: cover;
+
+    width: 100%;
+
+    height: 400px;
+
+}
+
+.M2 .info{
+
+    background-color: beige;
+    padding: 5px;
+
+    text-align: center;
+
+    font-size: 20px;
+
+    font-family: fantasy;
+
+    color: #e2c509;
+}
+#error{
+    
+    color: black;
+
+    font-size: 24px;
+
+    background-color: red;
+}
+
+label{
+    font-size: 27px;
+
+    font-family: cursive;
+
+    color: black;
+}
+select{
+    font-size: 18px;
+
+    font-family: arial;
+
+    color: black;
+
+    width: 350px;
+
+    height: 55px;
+}
+
+option{
+    font-size: 24px;
+
+    font-family: arial;
+
+    color: black;
+}
+#form{
+    align-items: center;
+
+    justify-content: center;
+
+}
+
+#form input{
+    font-size: 21px;
+
+    width: 350px;
+
+    height: 55px;
+}
+
+button{
+
+    font-weight: bold;
+
+    background-color: greenyellow;
+
+    color: black;
+
+    width: 150px;
+
+    height: 50px;
+}
+
+button:hover{
+    border: 5px solid green;
+    background-color: purple;
+}
+
+footer{
+
+    font-size: 29px;
+
+    background-color: greenyellow;
+
+    margin: 15px;
+
+    padding: 10px;
+}
